@@ -1,0 +1,11 @@
+# Talk app fingerprints
+
+[Talk](https://talk.heymax.im) shows an **App fingerprint** under *You*. It's a short hash of the exact app code your browser is running.
+
+If the fingerprint in your app matches one listed below, you're running a published version. If it doesn't match any of them, the code you received wasn't published here, so don't trust it.
+
+This list lives here, outside the server that runs Talk, so the server can't change it.
+
+| Date | Fingerprint | Version |
+|---|---|---|
+| 2026-12-19 | **5E01-ABA2-01B5** | daa78f6 |
