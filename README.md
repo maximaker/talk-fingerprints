@@ -10,3 +10,4 @@ This list lives here, outside the server that runs Talk, so the server can't cha
 |---|---|---|
 | 2026-12-19 | **5E01-ABA2-01B5** | daa78f6 |
 | 2026-12-19 | **6B9D-45E8-2C0A** | b375c65 |
+| 2026-12-19 | **9F47-8DE3-1A84** | d01af3f |
