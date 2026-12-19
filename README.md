@@ -13,3 +13,4 @@ This list lives here, outside the server that runs Talk, so the server can't cha
 | 2026-12-19 | **9F47-8DE3-1A84** | d01af3f |
 | 2026-12-19 | **2112-2FD5-3BA6** | 5ab400c |
 | 2026-12-19 | **E936-0192-2D06** | 7479ea7 |
+| 2026-12-19 | **4FF0-A7F0-D435** | b147ea8 |
