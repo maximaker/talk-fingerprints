@@ -9,3 +9,4 @@ This list lives here, outside the server that runs Talk, so the server can't cha
 | Date | Fingerprint | Version |
 |---|---|---|
 | 2026-12-19 | **5E01-ABA2-01B5** | daa78f6 |
+| 2026-12-19 | **6B9D-45E8-2C0A** | b375c65 |
